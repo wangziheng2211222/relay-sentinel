@@ -1,0 +1,17 @@
+.DS_Store
+._*
+/.build/
+/build/
+/dist/
+/.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+.env
+.env.*
+credentials.json
+*.relayadapter.json
+
+# Local screenshots can contain real account data.
+/docs/screenshots/*.png
